@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/class-schedule-management-for-gyms",
+        "title": "Class Schedule Management for Gyms",
+        "image": "/service-photos/class-schedule-management-for-gyms.webp"
+      },
+      {
+        "path": "/services/class-schedule-support",
+        "title": "Class schedule support",
+        "image": "/refresh-20261113/service1.webp"
+      },
+      {
+        "path": "/services/fitness-lead-follow-up",
+        "title": "Fitness lead follow up",
+        "image": "/refresh-20261113/service3.webp"
+      },
+      {
+        "path": "/services/fitness-lead-follow-up-solutions",
+        "title": "Fitness Lead Follow-Up Solutions",
+        "image": "/service-photos/fitness-lead-follow-up-solutions.webp"
+      },
+      {
+        "path": "/services/fitness-staff-scheduling-services",
+        "title": "Fitness Staff Scheduling Services",
+        "image": "/service-photos/fitness-staff-scheduling-services.webp"
+      },
+      {
+        "path": "/services/lead-follow-up-for-fitness-studios",
+        "title": "Lead Follow-Up for Fitness Studios",
+        "image": "/service-photos/lead-follow-up-for-fitness-studios.webp"
+      },
+      {
+        "path": "/services/remote-fitness-class-scheduling",
+        "title": "Remote Fitness Class Scheduling Services",
+        "image": "/service-photos/remote-fitness-class-scheduling.webp"
+      },
+      {
+        "path": "/services/studio-event-coordination",
+        "title": "Studio event coordination",
+        "image": "/refresh-20261113/service8.webp"
+      },
+      {
+        "path": "/services/studio-event-coordination-services",
+        "title": "Studio Event Coordination Services",
+        "image": "/service-photos/studio-event-coordination-services.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/fitness-back-office",
+        "title": "Fitness back office support",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/fitness-back-office-workflow-support",
+        "title": "Fitness Back Office Workflow Support",
+        "image": "/service-photos/fitness-back-office-workflow-support.webp"
+      },
+      {
+        "path": "/services/fitness-business-process-outsourcing",
+        "title": "Fitness Business Process Outsourcing Services",
+        "image": "/service-photos/fitness-business-process-outsourcing.webp"
+      },
+      {
+        "path": "/services/fitness-operations-efficiency-tools",
+        "title": "Fitness Operations Efficiency Tools Support",
+        "image": "/service-photos/fitness-operations-efficiency-tools.webp"
+      },
+      {
+        "path": "/services/fitness-studio-operational-support",
+        "title": "Fitness Studio Operational Support",
+        "image": "/service-photos/fitness-studio-operational-support.webp"
+      },
+      {
+        "path": "/services/virtual-assistant-for-gym-operations",
+        "title": "Virtual Assistant for Gym Operations",
+        "image": "/service-photos/virtual-assistant-for-gym-operations.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/fitness-member-communication-service",
+        "title": "Fitness Member Communication Service",
+        "image": "/service-photos/fitness-member-communication-service.webp"
+      },
+      {
+        "path": "/services/member-onboarding-support",
+        "title": "Member onboarding support",
+        "image": "/refresh-20261113/service7.webp"
+      },
+      {
+        "path": "/services/member-onboarding-support-for-fitness",
+        "title": "Member Onboarding Support for Fitness",
+        "image": "/service-photos/member-onboarding-support-for-fitness.webp"
+      },
+      {
+        "path": "/services/member-support",
+        "title": "Member support",
+        "image": "/refresh-20261113/service2.webp"
+      },
+      {
+        "path": "/services/membership-administration-outsourcing",
+        "title": "Membership Administration Outsourcing",
+        "image": "/service-photos/membership-administration-outsourcing.webp"
+      },
+      {
+        "path": "/services/membership-admin",
+        "title": "Membership administration support",
+        "image": "/refresh-20261113/service5.webp"
+      },
+      {
+        "path": "/services/remote-member-support-for-gyms",
+        "title": "Remote Member Support for Gyms",
+        "image": "/service-photos/remote-member-support-for-gyms.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/trainer-credential-management-service",
+        "title": "Trainer Credential Management Service",
+        "image": "/service-photos/trainer-credential-management-service.webp"
+      },
+      {
+        "path": "/services/trainer-records-management",
+        "title": "Trainer Records Management Services",
+        "image": "/service-photos/trainer-records-management.webp"
+      },
+      {
+        "path": "/services/trainer-records",
+        "title": "Trainer records support",
+        "image": "/refresh-20261113/service4.webp"
+      }
+    ]
+  }
+]
