@@ -45,6 +45,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         strategy="afterInteractive"
         nonce={nonce}
       />
-    </body>
+    <Reader17 /></body>
   </html>;
 }
+
+import Reader17 from "./Reader17";
